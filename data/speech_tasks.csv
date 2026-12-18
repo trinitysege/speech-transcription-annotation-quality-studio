@@ -1,0 +1,4 @@
+task_id,scenario,audio_file,language,speaker_count,duration_seconds,starter_transcript,reference_transcript
+SP001,Short customer support utterance,sp001.mp3,English,1,2.769,I need to update my delivery address.,I need to update my delivery address.
+SP002,Two-part instruction with a proper noun,sp002.mp3,English,1,3.396,Please send the report to Amina on Friday.,Please send the report to Amina on Friday.
+SP003,Short question with a number,sp003.mp3,English,1,3.082,Can we move the meeting to 3:30 tomorrow?,Can we move the meeting to 3:30 tomorrow?
