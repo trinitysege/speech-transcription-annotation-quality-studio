@@ -1,5 +1,8 @@
 # Speech Transcription and Annotation Quality Studio
 
+
+> **Portfolio directory:** [View the complete AI & Data Work Portfolio](https://github.com/trinitysege/python-data-annotation-validation-tool/blob/main/EMPLOYER_PORTFOLIO.md) for all 12 demonstrations, role mapping and live app links.
+
 [![CI](https://github.com/trinitysege/speech-transcription-annotation-quality-studio/actions/workflows/tests.yml/badge.svg)](https://github.com/trinitysege/speech-transcription-annotation-quality-studio/actions/workflows/tests.yml) [![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=trinitysege%2Fspeech-transcription-annotation-quality-studio&branch=main&mainModule=app.py)
 
 An interactive practice environment for **Speech Annotators, Transcriptionists and Audio Data QA Reviewers**. Users listen to short audio clips, enter transcripts, apply speaker labels and timestamps, add annotation tags, and export structured work.
