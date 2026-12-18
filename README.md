@@ -45,8 +45,8 @@ Capture the audio player, annotation form and exported review table. Save genuin
 GitHub Actions installs requirements and runs the unit tests on pushes and pull requests.
 
 
-## Deploy the interactive application
+## Live public demo
 
-Use the **Deploy to Streamlit** badge at the top of this README. Select the `main` branch and `app.py` as the application entry point. Streamlit Community Cloud uses the dependencies in `requirements.txt`.
+**[Launch Speech Transcription and Annotation Quality Studio](https://trinitysege-speech-transcription-annotation-quality--app-pupau0.streamlit.app/)**
 
-After deployment, test the full sample workflow in a private browser window before sharing the app URL with employers. The screenshot folder currently contains a note indicating where genuine application captures should be added; no mock screenshots are presented as real captures.
+This application is hosted on Streamlit Community Cloud. The source code, sample data, setup instructions and automated tests are available in this repository. Test the audio, editing or chatbot-review workflow and its export features before using the demo as an employment sample.
