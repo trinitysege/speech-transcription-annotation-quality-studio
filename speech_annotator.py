@@ -16,7 +16,7 @@ def load_tasks(path):
 
 def validate_annotation(annotation, duration):
     issues = []
-    transcript = str(annotation.get("ranscript", ""))).strip()
+    transcript = str(annotation.get("transcript", "")).strip()
     if not transcript:
         issues.append("Transcript cannot be empty.")
     try:
