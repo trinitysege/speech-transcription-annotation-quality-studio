@@ -1,5 +1,7 @@
 # Speech Transcription and Annotation Quality Studio
 
+[![CI](https://github.com/trinitysege/speech-transcription-annotation-quality-studio/actions/workflows/tests.yml/badge.svg)](https://github.com/trinitysege/speech-transcription-annotation-quality-studio/actions/workflows/tests.yml) [![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=trinitysege%2Fspeech-transcription-annotation-quality-studio&branch=main&mainModule=app.py)
+
 An interactive practice environment for **Speech Annotators, Transcriptionists and Audio Data QA Reviewers**. Users listen to short audio clips, enter transcripts, apply speaker labels and timestamps, add annotation tags, and export structured work.
 
 ## What is included
@@ -41,3 +43,10 @@ Capture the audio player, annotation form and exported review table. Save genuin
 
 ## CI
 GitHub Actions installs requirements and runs the unit tests on pushes and pull requests.
+
+
+## Deploy the interactive application
+
+Use the **Deploy to Streamlit** badge at the top of this README. Select the `main` branch and `app.py` as the application entry point. Streamlit Community Cloud uses the dependencies in `requirements.txt`.
+
+After deployment, test the full sample workflow in a private browser window before sharing the app URL with employers. The screenshot folder currently contains a note indicating where genuine application captures should be added; no mock screenshots are presented as real captures.
